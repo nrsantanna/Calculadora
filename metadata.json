@@ -1,0 +1,7 @@
+{
+  "name": "Kids' Voice Calculator",
+  "description": "A fun and friendly calculator web app for kids, complete with voice input, interactive help, and colorful themes. Children can perform basic calculations by clicking buttons or by asking math questions using their voice.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
